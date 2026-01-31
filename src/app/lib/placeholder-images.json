@@ -1,0 +1,23 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "flood-alert",
+      "description": "Flood alert in coastal areas",
+      "imageUrl": "https://picsum.photos/seed/flood1/800/600",
+      "imageHint": "flood disaster"
+    },
+    {
+      "id": "cyclone-track",
+      "description": "Cyclone tracking map",
+      "imageUrl": "https://picsum.photos/seed/cyclone1/800/600",
+      "imageHint": "cyclone storm"
+    },
+    {
+      "id": "earthquake-relief",
+      "description": "Earthquake relief operations",
+      "imageUrl": "https://picsum.photos/seed/quake1/800/600",
+      "imageHint": "earthquake relief"
+    }
+  ]
+}

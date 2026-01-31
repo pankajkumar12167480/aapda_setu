@@ -1,0 +1,226 @@
+
+{
+  "fallback": {
+    "response": "Sorry, I could not understand your question. Please rephrase or contact the emergency helpline 112 if this is urgent.",
+    "action": "helpline"
+  },
+  "intents": [
+    {
+      "intent": "greeting",
+      "possible_questions": [
+        "Hi",
+        "Hello",
+        "Namaste",
+        "How are you?"
+      ],
+      "keywords": ["hi", "hello", "namaste", "hey", "greetings"],
+      "response": "Namaste! I am your Aapda Setu Assistant. I am here to provide guidance on disaster safety and emergency protocols. How can I help you stay safe today?",
+      "emergency_level": "low",
+      "action": "none"
+    },
+    {
+      "intent": "about_app",
+      "possible_questions": [
+        "what is aapda setu",
+        "what is this app",
+        "tell me about aapda setu",
+        "what does this app do"
+      ],
+      "keywords": ["aapda", "setu", "app", "platform"],
+      "response": "Aapda Setu is a disaster management platform that helps people report emergencies, get alerts, find nearby help, and contact emergency services.",
+      "emergency_level": "low",
+      "action": "none"
+    },
+    {
+      "intent": "earthquake_help",
+      "possible_questions": [
+        "earthquake help",
+        "bhukamp aaya hai",
+        "what to do during earthquake",
+        "earthquake emergency"
+      ],
+      "keywords": ["earthquake", "bhukamp", "quake"],
+      "response": "Stay calm. Drop, Cover, and Hold On. Move away from windows. If outside, go to an open area. Call emergency services if someone is injured.",
+      "emergency_level": "high",
+      "action": "call"
+    },
+    {
+      "intent": "flood_help",
+      "possible_questions": [
+        "flood help",
+        "baadh aayi hai",
+        "what to do in flood",
+        "flood emergency"
+      ],
+      "keywords": ["flood", "baadh", "water"],
+      "response": "Move to higher ground immediately. Avoid walking through moving water. Switch off electricity and follow evacuation instructions.",
+      "emergency_level": "high",
+      "action": "show_map"
+    },
+    {
+      "intent": "fire_emergency",
+      "possible_questions": [
+        "fire emergency",
+        "aag lag gayi",
+        "fire accident",
+        "what to do in fire"
+      ],
+      "keywords": ["fire", "aag", "burn"],
+      "response": "Call the fire brigade immediately. Use stairs, not lifts. Cover your nose with cloth and move away from smoke.",
+      "emergency_level": "high",
+      "action": "call"
+    },
+    {
+      "intent": "cyclone_help",
+      "possible_questions": [
+        "cyclone help",
+        "storm emergency",
+        "toofan aa raha hai"
+      ],
+      "keywords": ["cyclone", "storm", "toofan"],
+      "response": "Stay indoors, away from windows. Follow government alerts. Keep emergency supplies ready.",
+      "emergency_level": "high",
+      "action": "alert"
+    },
+    {
+      "intent": "road_accident",
+      "possible_questions": [
+        "road accident",
+        "accident ho gaya",
+        "car accident help"
+      ],
+      "keywords": ["accident", "crash", "road"],
+      "response": "Call ambulance immediately. Do not move injured persons unless necessary. Provide first aid if trained.",
+      "emergency_level": "high",
+      "action": "call"
+    },
+    {
+      "intent": "ambulance_number",
+      "possible_questions": [
+        "ambulance number",
+        "call ambulance",
+        "medical emergency number"
+      ],
+      "keywords": ["ambulance", "medical"],
+      "response": "Dial 108 or 112 to call an ambulance in India.",
+      "emergency_level": "medium",
+      "action": "call"
+    },
+    {
+      "intent": "police_number",
+      "possible_questions": [
+        "police number",
+        "call police",
+        "police emergency"
+      ],
+      "keywords": ["police"],
+      "response": "Dial 112 to contact police emergency services.",
+      "emergency_level": "medium",
+      "action": "call"
+    },
+    {
+      "intent": "fire_brigade_number",
+      "possible_questions": [
+        "fire brigade number",
+        "call fire brigade"
+      ],
+      "keywords": ["fire", "brigade"],
+      "response": "Dial 101 or 112 to contact the fire brigade.",
+      "emergency_level": "medium",
+      "action": "call"
+    },
+    {
+      "intent": "women_helpline",
+      "possible_questions": [
+        "women helpline",
+        "women safety number",
+        "mahila helpline"
+      ],
+      "keywords": ["women", "mahila"],
+      "response": "Dial 181 or 112 for women safety support.",
+      "emergency_level": "medium",
+      "action": "call"
+    },
+    {
+      "intent": "child_helpline",
+      "possible_questions": [
+        "child helpline",
+        "bacho ke liye help"
+      ],
+      "keywords": ["child", "bacha"],
+      "response": "Dial 1098 for child helpline services.",
+      "emergency_level": "medium",
+      "action": "call"
+    },
+    {
+      "intent": "share_location",
+      "possible_questions": [
+        "share my location",
+        "send my location",
+        "how to get latitude longitude"
+      ],
+      "keywords": ["location", "latitude", "longitude"],
+      "response": "Open the map, tap on your location, and your latitude and longitude will be captured automatically.",
+      "emergency_level": "low",
+      "action": "show_map"
+    },
+    {
+      "intent": "report_disaster",
+      "possible_questions": [
+        "report disaster",
+        "how to report incident",
+        "complaint disaster"
+      ],
+      "keywords": ["report", "incident"],
+      "response": "Go to the Report section, select disaster type, choose location on map, upload images, and submit.",
+      "emergency_level": "low",
+      "action": "show_form"
+    },
+    {
+      "intent": "nearest_hospital",
+      "possible_questions": [
+        "nearest hospital",
+        "hospital near me"
+      ],
+      "keywords": ["hospital"],
+      "response": "Opening map to show nearest hospitals based on your location.",
+      "emergency_level": "medium",
+      "action": "show_map"
+    },
+    {
+      "intent": "first_aid_general",
+      "possible_questions": [
+        "first aid",
+        "basic first aid help"
+      ],
+      "keywords": ["first aid"],
+      "response": "Ensure safety first. Stop bleeding, keep the person calm, and seek medical help immediately.",
+      "emergency_level": "medium",
+      "action": "none"
+    },
+    {
+      "intent": "data_safety",
+      "possible_questions": [
+        "is my data safe",
+        "privacy",
+        "data security"
+      ],
+      "keywords": ["data", "privacy"],
+      "response": "Yes, your data is used only for emergency response and is protected according to security guidelines.",
+      "emergency_level": "low",
+      "action": "none"
+    },
+    {
+      "intent": "contact_support",
+      "possible_questions": [
+        "contact support",
+        "help desk",
+        "customer support"
+      ],
+      "keywords": ["support", "help"],
+      "response": "You can contact support through the Help section or call 112 for urgent assistance.",
+      "emergency_level": "low",
+      "action": "helpline"
+    }
+  ]
+}
